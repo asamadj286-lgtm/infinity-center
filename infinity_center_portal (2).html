@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>INFINITY CENTER</title>
+<style>
+:root{--o:#ff7900;--bg:#101010;--panel:#1c1c1c;--muted:#aaa}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#57300e 0,#17120e 28%,#101010 65%);color:#f7f4ef;font-family:Tahoma,Arial,sans-serif}
+.wrap{max-width:620px;margin:auto;padding:22px 16px 36px}.screen{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.logo{width:82px;height:82px;border:2px solid var(--o);border-radius:25px;display:grid;place-items:center;color:var(--o);font-size:48px;font-weight:bold;box-shadow:0 0 35px #ff790044;margin-bottom:18px}
+h1{font-size:29px;letter-spacing:2px;margin:0 0 8px}h1 span{color:var(--o)}.tag{color:#bdb5ad;font-size:13px;letter-spacing:.5px}
+.welcome{font-size:23px;font-weight:bold;margin:30px 0 10px}.desc{font-size:13px;color:#aaa;line-height:1.9;max-width:330px}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:15px 18px;font-size:16px;font-weight:bold;cursor:pointer;background:var(--o);color:#17100a;margin-top:20px}
+.secondary{background:#292929;color:#fff;border:1px solid #494039}.phone{margin-top:18px;color:#ddd;text-decoration:none;direction:ltr;font-size:15px}.private{margin-top:22px;color:#a9a09a;font-size:11px;border:1px solid #51402f;padding:8px 13px;border-radius:30px;background:#20180f}
+.hidden{display:none!important}.top{display:flex;align-items:center;justify-content:space-between;margin:8px 0 22px}.brand{font-weight:900;letter-spacing:1px}.brand span{color:var(--o)}.mini{font-size:11px;color:#aaa}
+.card{background:linear-gradient(145deg,#222,#171717);border:1px solid #39312a;border-radius:19px;padding:16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#121212;border:1px solid #38332e;border-radius:15px;padding:18px 10px;text-align:center;cursor:pointer}.tile .ico{font-size:25px;color:var(--o);margin-bottom:8px}.tile b{display:block;font-size:14px}.tile small{display:block;color:#999;font-size:11px;margin-top:5px}
+.label{display:block;color:#aaa;font-size:12px;margin:0 0 8px}input,select{width:100%;background:#101010;color:#fff;border:1px solid #49413a;border-radius:11px;padding:12px;font:inherit;outline:none}input:focus,select:focus{border-color:var(--o)}
+.scoreboard{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.team{background:#111;border:1px solid #3b3936;border-radius:15px;padding:13px 8px;text-align:center}.score{font-size:48px;color:var(--o);font-weight:900}.teamname{font-size:13px;min-height:20px}
+.action{width:100%;background:var(--o);color:#17100a;border:0;border-radius:12px;padding:13px;font-weight:bold;margin-top:12px;font-size:15px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.actions button{background:#333;color:white;border:1px solid #4a4a4a;border-radius:11px;padding:12px;font-weight:bold;margin-top:10px}.history{font-size:13px;color:#ccc}.entry{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid #333}.entry strong{color:var(--o)}.back{background:none;border:0;color:var(--o);font:inherit;padding:5px 0;cursor:pointer}.foot{text-align:center;color:#777;font-size:10px;margin-top:22px}
+</style>
+</head>
+<body><main class="wrap">
+<section id="welcome" class="screen">
+ <div class="logo">∞</div><h1>INFINITY <span>CENTER</span></h1><div class="tag">YOUR PLACE · YOUR GAME</div>
+ <div class="welcome">أهلاً بكم في عالم إنفنتي</div>
+ <div class="desc">تجربة اللعب والتحدّي تبدأ من هنا. لوحة إنفنتي الرقمية الخاصة بروّاد المركز.</div>
+ <div class="private">✦ خاص بروّاد إنفنتي</div>
+ <button class="btn" onclick="show('home')">ابدأ الآن ←</button>
+ <a class="phone" href="tel:07711141418">07711141418 · اتصل بإنفنتي</a>
+</section>
+<section id="home" class="hidden">
+ <div class="top"><div class="brand">∞ INFINITY <span>CENTER</span><div class="mini">أهلاً بك في عالم إنفنتي</div></div><button class="back" onclick="show('welcome')">الرئيسية</button></div>
+ <div class="card"><div class="mini">مرحباً بك في</div><h2 style="margin:7px 0;color:var(--o)">عالم إنفنتي</h2><div class="mini">اختر تجربتك وابدأ التحدّي</div></div>
+ <div class="grid">
+  <div class="tile" onclick="show('hokm')"><div class="ico">♠</div><b>لعبة الحكم</b><small>تسجيل النقاط والجولات</small></div>
+  <div class="tile" onclick="alert('قريباً: قسم البطولات')"><div class="ico">🏆</div><b>البطولات</b><small>تحديات ومنافسات إنفنتي</small></div>
+  <div class="tile" onclick="alert('قريباً: سجل المباريات')"><div class="ico">◷</div><b>سجل المباريات</b><small>نتائجك السابقة</small></div>
+  <div class="tile" onclick="alert('قريباً: إحصائيات اللاعبين')"><div class="ico">♟</div><b>اللاعبون</b><small>إحصائيات وترتيب</small></div>
+ </div>
+ <div class="card" style="text-align:center"><div class="mini">للتواصل مع المركز</div><a class="phone" href="tel:07711141418">07711141418</a></div>
+ <div class="foot">INFINITY CENTER · PLAY WITH INFINITY</div>
+</section>
+<section id="hokm" class="hidden">
+ <div class="top"><div class="brand">∞ INFINITY <span>HOKM</span></div><button class="back" onclick="show('home')">← القائمة</button></div>
+ <div class="card">
+  <span class="label">أسماء الفريقين</span><div class="grid"><input id="nameA" value="الفريق الأول"><input id="nameB" value="الفريق الثاني"></div>
+  <div class="scoreboard"><div class="team"><div class="teamname" id="titleA">الفريق الأول</div><div class="score" id="scoreA">0</div><small>نقطة</small></div><div class="team"><div class="teamname" id="titleB">الفريق الثاني</div><div class="score" id="scoreB">0</div><small>نقطة</small></div></div>
+ </div>
+ <div class="card">
+  <span class="label">الفريق الفائز بالجولة</span><select id="winner"><option value="A">الفريق الأول</option><option value="B">الفريق الثاني</option></select>
+  <div style="height:12px"></div><span class="label">نوع الفوز</span><select id="kind"><option value="1">عادي ×1</option><option value="2">كوت ×2</option><option value="3">كوت 3 ×3</option></select>
+  <div style="height:12px"></div><span class="label">نقاط الجولة</span><input id="points" type="number" min="1" max="99" value="1">
+  <button class="action" onclick="addRound()">＋ تسجيل نتيجة الجولة</button>
+  <div class="actions"><button onclick="undo()">↶ تراجع عن آخر جولة</button><button onclick="resetGame()">إعادة المباراة</button></div>
+ </div>
+ <div class="card"><b>سجل الجولات</b><div id="history" class="history" style="margin-top:10px">لا توجد جولات مسجلة بعد.</div></div>
+ <div class="foot">INFINITY CENTER · HOKM SCOREBOARD</div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);let rounds=[];
+function show(id){['welcome','home','hokm'].forEach(x=>$(x).classList.toggle('hidden',x!==id));window.scrollTo(0,0)}
+function names(){return [($('nameA').value.trim()||'الفريق الأول'),($('nameB').value.trim()||'الفريق الثاني')]}
+function render(){let n=names(),t=rounds.reduce((a,r)=>(a[r.team]+=r.points*r.mult,a),{A:0,B:0});$('titleA').textContent=n[0];$('titleB').textContent=n[1];$('winner').options[0].text=n[0];$('winner').options[1].text=n[1];$('scoreA').textContent=t.A;$('scoreB').textContent=t.B;$('history').innerHTML=rounds.length?rounds.map((r,i)=>`<div class="entry"><span>الجولة ${i+1} · ${r.team==='A'?n[0]:n[1]} · ${r.mult>1?'كوت ×'+r.mult:'عادي'}</span><strong>+${r.points*r.mult}</strong></div>`).reverse().join(''):'لا توجد جولات مسجلة بعد.';try{localStorage.setItem('infinity-hokm-v2',JSON.stringify({rounds,n}))}catch(e){}}
+function addRound(){let p=Math.floor(Number($('points').value)),m=Number($('kind').value);if(!Number.isFinite(p)||p<1||p>99){alert('أدخل نقاطاً من 1 إلى 99');return}rounds.push({team:$('winner').value,mult:m,points:p});render()}
+function undo(){if(rounds.length){rounds.pop();render()}}
+function resetGame(){if(confirm('تأكيد تصفير المباراة؟')){rounds=[];render()}}
+$('nameA').addEventListener('input',render);$('nameB').addEventListener('input',render);
+try{let old=JSON.parse(localStorage.getItem('infinity-hokm-v2'));if(old&&Array.isArray(old.rounds)){rounds=old.rounds;if(old.n){$('nameA').value=old.n[0];$('nameB').value=old.n[1]}}}catch(e){}render();
+</script></body></html>
